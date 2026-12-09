@@ -54,7 +54,7 @@ Como se menciono previamente, se modeló en DWSIM un ciclo Claude simple basado 
 
 [10] Choi, M.; Jung, W.; Lee, S.; Joung, T.; Chang, D. Thermal Efficiency and Economics of a Boil-Off Hydrogen Re-Liquefaction System Considering the Energy Efficiency Design Index for Liquid Hydrogen Carriers. Energies 2021, 14, 4566. https://doi.org/10.3390/en14154566
 
-[11] Kim, D.; Trædal, S.; Berstad, D.; Nekså, P.; Yum, K. K. Hydrogen Re-liquefaction Process for Boil-off Gas Handling on a Large-scale Liquid Hydrogen Carrier. In Proceedings of the 17th IIR International Conference, Cryogenics 2023, Dresden, Germany, April 25–28; 2023, Paper 132. https://nva.sikt.no/registration/0198cc7b3671-231236fd-47a4-4220-8bfa-9ca5a2c9c630
+[11] Kim, D.; Traedal, S.; Berstad, D.; Nekså, P.; Yum, K. K. Hydrogen Re-liquefaction Process for Boil-off Gas Handling on a Large-scale Liquid Hydrogen Carrier. In Proceedings of the 17th IIR International Conference, Cryogenics 2023, Dresden, Germany, April 25–28; 2023, Paper 132. https://nva.sikt.no/registration/0198cc7b3671-231236fd-47a4-4220-8bfa-9ca5a2c9c630
 
 [12] Huerta, F.; Vesovic, V. CryoEvap: An Open-source Software to Simulate the Evaporation of Cryogenic Liquids in Vertically Orientated Storage Tanks. SoftwareX 2025, 30, 102099. https://doi.org/10.1016/j.softx.2025.102099
 
