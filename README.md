@@ -29,7 +29,105 @@ Para adaptar uno de estos tanques al modelo base de CryoEvap, se definió una ge
 
 ### 2.3. Desarrollo del ciclo de relicuefacción en DWSIM
 
-Como se menciono previamente, se modeló en DWSIM un ciclo Claude simple basado en el esquema de Zhang et al [4]. Se incorporaron cuatro etapas de compresión, considerando una razón máxima de compresión de 3 por etapa según lo propuesto por Kim et al. [11], con enfriamiento intermedio (con el objetivo de reducir el trabajo de compresión), tres intercambiadores criogénicos, un divisor de flujo, un turboexpansor, una válvula Joule–Thomson, un separador gas–líquido y recirculaciones. Se utilizó una presión máxima de 78 bar y una división de flujo del 65% hacia el expansor, según los parámetros del estudio de Omori et al [9]. Como alimentación se consideraron 937,5 kg/h (22.5 t/d) de BOG a 55,55 K y 1,1 bar absolutos, correspondientes al caso marítimo de Kim et al., de 162.000 m3 y un BOR volumétrico de 0,2 % diario [11]. El objetivo de este modelo es estimar el SEC de la relicuefacción bajo dichas condiciones y realizar un análisis de sensibilidad para evaluar el efecto de las variaciones del caudal de BOG y de la presión de operación sobre el consumo específico de energía (SEC).
+Como se menciono previamente, se modeló en DWSIM un ciclo Claude simple basado en el esquema de Zhang et al [4]. Se incorporaron cuatro etapas de compresión, considerando una razón máxima de compresión de 3 por etapa según lo propuesto por Kim et al. [11], con enfriamiento intermedio (con el objetivo de reducir el trabajo de compresión), tres intercambiadores criogénicos, un divisor de flujo, un turboexpansor, una válvula Joule–Thomson, un separador gas–líquido y recirculaciones. Se utilizó una presión máxima de 78 bar y una división de flujo del 65% hacia el expansor, según los parámetros del estudio de Omori et al [9]. Como alimentación se consideraron 937,5 kg/h (22.5 t/d) de BOG a 55,55 K y 1,1 bar absolutos, correspondientes al caso marítimo de Kim et al., de 162.000 m3 y un BOR volumétrico de 0,2% diario [11]. El objetivo de este modelo es estimar el SEC de la relicuefacción bajo dichas condiciones y realizar un análisis de sensibilidad para evaluar el efecto de las variaciones del caudal de BOG y de la presión de operación sobre el consumo específico de energía (SEC).
+
+
+## Declaración de uso de inteligencia artificial
+
+**Nombre:** Benjamin John Rhomberg Parada  
+**Proyecto:** 30 
+**Fecha:** 09/12/2026
+
+### Tipo de uso de IA
+
+- [ ] No usé IA en este proyecto.
+- [x] Usé IA para escribir, depurar o modificar el código.
+- [x] Usé IA para documentar el código.
+- [x] Usé IA para elaborar o mejorar figuras o el esquema físico.
+- [x] Usé IA para mejorar la estructura o la redacción del texto.
+- [x] Otros uso
+
+### Herramientas utilizadas
+
+| Herramienta (nombre y versión) | Para qué se usó | Archivos o secciones afectadas | Cómo verifiqué el resultado |
+|---|---|---|---|
+| ChatGPT (OpenAI, GPT-6.2) | Apoyo en la modificación y depuración del código original de CryoEvap. | tanque_maritimo_LH2.ipynb | Se fue paso a paso analizando el código previo y como pude cambiar datos para ajustar a propiedades nuevas|
+| ChatGPT (OpenAI, GPT-6.2) | Apoyo en entender información relacionada a fuentes. | Archivo DWSIM, Dimensionamiento y readME  | Se uso para explicar algunos conceptos de algunos papers al igual que resumir secciones de ellos o buscar información pertinente cuando tenia dudas (de igual forma se busco dentro de los textos para verificar la información propuesta)|
+| ChatGPT (OpenAI, GPT-6.2) | Transcripción de datos de DWSIM y ayuda en elaboración de gráficos. | Notebook de análisis DWSIM | Se uso para transcribir datos y tabularlos directamente en Python por medio de otorgar los datos de DWSIM para acelerar transcripción (se reviso columnas de las tablas con respecto a la fuente original para asegurar consistencia |
+| ChatGPT (OpenAI, GPT-6.2) | Revisión de fuentes bibliográficas dadas para asegurar consistencias numéricas usadas. | README.md, modelo y notebooks | Se uso para doble verificar que los supuestos y datos que use de las fuentes efectivamente se pueden respaldar (al ver que lo que yo pensaba coincidia con lo dicho por la IA y el texto, lograba verificar que estaba correcto la información que use) |
+| ChatGPT (OpenAI, GPT-6.2) | Organización, revisión y propuestas de cambios de estructura para los textos. | README.md y documentación del proyecto | Se uso para verificar errores en ortografia, encabezados mal puestos y otros tipos de errores de estructura, por lo que al revisar el código si encontraba un error estaba verificado el resultado. |
+| ChatGPT (OpenAI, GPT-6.2) | Organización de los prompts utilizados y preparación de la declaración de uso de IA. | README.md y declaración de IA | Revisión de los requisitos de la rúbrica. |
+
+### Prompts utilizados
+
+A continuación, se presentan los prompts utilizados para fines distintos de la generación, modificación, depuración y documentación del código.
+
+- "quiero que me ordenes estas fuentes que te di en un documento Word para usarlo despues. Si es que algunos tienen sus propios diagramas incluye sus fotos tambien para entender las diferencias entre estos sistemas y el base que quiero armar yo"
+
+- "entonces, divisor flujo y separador son cosas distintas?"
+
+- "Por qué al ingresar una temperatura de 22,85°C el programa me lo cambia a 600?"
+
+- "como puedo correr el analisis?" (se le mando foto a la IA de la interfaz porque no encontraba el botón para correr el análisis de sensibilidad)
+
+- "que puede significar este error?" (se mando foto de error de timeout de la simulación)
+
+- "y este?" (se mando foto de error de superar limite intercambio calor en heater)
+
+- "Cómo puedo aumentar el tiempo de simulación?"
+
+- "cual podría ser la razón porque se esta congelando la simulación cada vez que la corro?"
+
+- "estos fueron los datos que obtuve, como los puedo pasar a python?"
+
+- "me transformas esto en codigo python para poder utilizarlo despues?"
+  (Se adjuntó una imagen de la tabla de resultados del caso base).
+
+- "transformame esto en codigo python"
+  (Se adjuntó una imagen de la tabla de parámetros de operación y sus fuentes)
+
+- "es esto diferente al cooler necesario despues del compresor que sale en el paper?"
+
+- "revisa la estructura de lo que escribi para ver si esta bien"
+
+- "cual esta mal enumerado de mis titulos?"
+
+- "ahora dime si esta bien"
+
+- "me das la referencia al archivo de cryoevap?"
+
+- "me puedes transformar esta lista de citas en formato ACS?"
+
+- "joule thompson es un cliclo?"
+
+- "reverse brayton no se basa en JT pero los otros si?"
+
+- "entonces, el hidrogeno se enfria mendiante joule thomson al perder presion?"
+
+- "a que se refiere con que no necesita preenfriamiento?"
+
+- "cuales son las diferencias entre los distintos tipos de ciclo de claude mencionados?"
+  (En relación con https://www.sciencedirect.com/science/article/pii/S1364032123000606).
+
+- "el separador es por si queda mas de una fase?"
+
+- "como supuesto, se podría transformar un tanque esférico en cilindrio utilizando mismo radio y volumen? (se que probablemente exista alguna diferencia menor en superficie)"
+
+- "este tanque de este paper podría ajustarse a cryoevap con lo ultimo que te mencione?"
+
+- "ahora en base a la rubrica, ayudame a crear la declaracion de IA como pide la rubrica que te voy a mandar. este prompt de pedir los prompts para ordenarlos tambm inclúyelo, no incluyas la ultima parte de reflexion"
+
+
+
+### Reflexión personal sobre el uso de IA
+
+En general, considero que el uso de inteligencia artificial fue de gran utilidad para el desarrollo de este proyecto. Su uso consistio principalmente en comprender conceptos de la bibliografía, facilitar la modificación del código existente (en este caso gran mayoría fue para la parte de dimensionamiento, mientras que el resto fue mas que nada preguntar sobre como funcionaban algunas herramientas de DWSIM y documentación) al igual que ordenar de mejor forma toda la información que se iba recopilando (por ejemplo pidiendo que lo agrupara en documentos Word). A pesar de su utilidad, hay que destacar que siempre es necesario revisar con gran detalle la información otorgada por IA, ya que no siempre será correcta, es por esto que se reviso de forma consistente la información dada y se pidió explicaciones de lo entregado. De esta misma forma, al ser especifico y preguntar a la IA mas explicaciones y detalles de su información, se logro un mayor conocimiento de los temas, como fue con el caso de los ciclos (como el de Claude) para las charlas relámpagos y esta entrega. Otros casos donde pude encontrar limitaciones para la IA fueron en intentar interpretar respuestas de DWSIM (como fueron los errores). Uno de estos casos fue cuando le pedi que me explicara los errores de timeout y de errores en los intercambiadores, donde al intentar implementar sus soluciones solo termine dándome vueltas. Finalmente logre resolver este problema por mi mismo por medio de volver a construir los distintos equipos, donde aprendí que para los reciclos conviene ir armando de al fondo hacia el frente de uno en uno para asegurar convergencia, ya que DWSIM no es bueno para resolver multiples equipos a la vez. De esta forma, como resumen de mi reflexión, la IA puede ser una herramienta muy útil, y para algunas aplicaciones, puede ahorrar mucho tiempo y generar grandes mejoras para el trabajo. No obstante, tiene sus limitaciones, por lo que su revisión exhaustiva y criterio propio son indispensables para su uso.
+
+### Declaración de autoría
+
+Declaro que el texto de esta entrega es de mi autoría, que la información anterior es completa y veraz, y que puedo explicar todo el código entregado.
+
+**Firma:** Benjamin Rhomberg
 
 
 ## Referencias
