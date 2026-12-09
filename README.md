@@ -35,19 +35,33 @@ Como se menciono previamente, se modeló en DWSIM un ciclo Claude simple basado 
 ## Referencias
 
 [1] Wang, J.; Alkhaledi, A. N. F. N. R.; Hughes, T. J.; Webley, P. A. Technoeconomic Investigation of Optimal Storage Pressure and Boil-off Gas Utilisation in Large Liquid Hydrogen Carriers. Appl. Energy 2025, 384, 125356. https://doi.org/10.1016/j.apenergy.2025.125356
+
 [2] Ministerio de Energía de Chile. Reporte de Proyectos Energéticos: Marzo 2026. 2026, p 22. https://energia.gob.cl/sites/default/files/documentos/reporte_de_proyectos_-_marzo_2026.pdf
+
 [3] Al Ghafri, S. Z. S.; Swanger, A.; Jusko, V.; Siahvashi, A.; Perez, F.; Johns, M. L.; May, E. F. Modelling of Liquid Hydrogen Boil-Off. Energies 2022, 15, 1149. https://doi.org/10.3390/en15031149
+
 [4] Zhang, T.; Uratani, J.; Huang, Y.; Xu, L.; Griffiths, S.; Ding, Y. Hydrogen Liquefaction and Storage: Recent Progress and Perspectives. Renew. Sustain. Energy Rev. 2023, 176, 113204. https://doi.org/10.1016/j.rser.2023.113204
+
 [5] Ministerio de Energía de Chile. Informe Discusión Mesa Técnica Asesora Ley N° 21.667: Modifica Diversos Cuerpos Legales, en Materia de Estabilización Tarifaria; Gobierno de Chile: Santiago, Chile, 2024; pp 89–90. https://energia.gob.cl/sites/default/files/documentos/informe_mesa_tecnica_tarifas.pdf
+
 [6] Kawasaki Heavy Industries, Ltd. Kawasaki Proves Excellent Thermal-insulation Performance for Liquefied Hydrogen Storage Tanks. 2023, December 11. https://global.kawasaki.com/en/corp/newsroom/news/detail/?f=20231211_8742 
+
 [7] Morales-Ospino, R.; Celzard, A.; Fierro, V. Strategies to Recover and Minimize Boil-off Losses during Liquid Hydrogen Storage. Renew. Sustain. Energy Rev. 2023, 182, 113360. https://doi.org/10.1016/j.rser.2023.113360
+
 [8] Aziz, M. Liquid Hydrogen: A Review on Liquefaction, Storage, Transportation, and Safety. Energies 2021, 14, 5917. https://doi.org/10.3390/en14185917
+
 [9] Omori, K. M.; Mazon-Cartagena, R.; Fernández-Torres, M. J.; Caballero, J. A.; Ravagnani, M. A. S. S.; Pavão, L. V.; Costa, C. B. B. Sensitivity Analysis in Simple Cycles for Hydrogen Liquefaction. Processes 2025, 13, 3076. https://doi.org/10.3390/pr13103076
+
 [10] Choi, M.; Jung, W.; Lee, S.; Joung, T.; Chang, D. Thermal Efficiency and Economics of a Boil-Off Hydrogen Re-Liquefaction System Considering the Energy Efficiency Design Index for Liquid Hydrogen Carriers. Energies 2021, 14, 4566. https://doi.org/10.3390/en14154566
+
 [11] Kim, D.; Trædal, S.; Berstad, D.; Nekså, P.; Yum, K. K. Hydrogen Re-liquefaction Process for Boil-off Gas Handling on a Large-scale Liquid Hydrogen Carrier. In Proceedings of the 17th IIR International Conference, Cryogenics 2023, Dresden, Germany, April 25–28; 2023, Paper 132. https://nva.sikt.no/registration/0198cc7b3671-231236fd-47a4-4220-8bfa-9ca5a2c9c630
+
 [12] Huerta, F.; Vesovic, V. CryoEvap: An Open-source Software to Simulate the Evaporation of Cryogenic Liquids in Vertically Orientated Storage Tanks. SoftwareX 2025, 30, 102099. https://doi.org/10.1016/j.softx.2025.102099
+
 [13] Huerta, F. CryoEvap-v1; GitHub Repository, Notebook S1_LH2_mid.ipynb. https://github.com/felipehuerta17/CryoEvap-v1
+
 [14] Wang, J.; Webley, P. A.; Hughes, T. J. Thermodynamic Modelling of Low Fill Levels in Cryogenic Storage Tanks for Application to Liquid Hydrogen Maritime Transport. Appl. Therm. Eng. 2024, 256, 124054. https://doi.org/10.1016/j.applthermaleng.2024.124054
+
 [15] National Institute of Standards and Technology. Cryogenic Material Properties: Polyurethane. https://trc.nist.gov/cryogenics/materials/Polyurethane/polyurethanerev.html 
 
 
